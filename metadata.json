@@ -1,0 +1,6 @@
+{
+  "name": "Wild Haven Idle",
+  "description": "야생동물 보호구역을 복원하고, 구조된 야생동물의 회복과 적응을 돕는 따뜻하고 세련된 방치형 힐링 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
